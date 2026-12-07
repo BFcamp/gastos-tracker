@@ -1,5 +1,4 @@
-// Completá con los datos de tu proyecto: Supabase > Project Settings > API.
-// La clave "anon public" está pensada para ir en la página: los datos los protegen
-// las reglas de supabase/01_tablas.sql. Nunca pongas acá la clave "service_role".
-window.SUPABASE_URL = "https://TU-PROYECTO.supabase.co";
-window.SUPABASE_ANON_KEY = "TU-CLAVE-ANON-PUBLIC";
+// Proyecto de Supabase "gastos-tracker". La clave publicable está pensada para ir en la página:
+// los datos los protegen las reglas de supabase/01_tablas.sql. Nunca pongas acá una clave secreta.
+window.SUPABASE_URL = "https://odpjxvbcdfgdvtequwwr.supabase.co";
+window.SUPABASE_ANON_KEY = "sb_publishable_s8-Sjmtk3kP5MSfr7Cnv0Q_jFIXWU9H";
